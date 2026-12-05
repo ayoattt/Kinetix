@@ -1,0 +1,31 @@
+show "=== List Creation ==="
+$games = ("Minecraft", "Terraria", "Geometry Dash")
+show $games
+
+show "=== List Length ==="
+show $games.length
+
+show "=== Adding Items ==="
+$games.add("Roblox")
+show $games
+
+show "=== Checking Items ==="
+show $games.contains("Minecraft")
+show $games.contains("Fortnite")
+
+show "=== Removing Items ==="
+$games.remove("Terraria")
+show $games
+
+show "=== Getting Items ==="
+show $games.get(0)
+show $games.get(1)
+
+show "=== Setting Items ==="
+$games.set(0, "Stardew Valley")
+show $games
+
+show "=== Clearing List ==="
+$games.clear()
+show $games
+show $games.length

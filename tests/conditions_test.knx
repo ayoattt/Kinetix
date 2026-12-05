@@ -1,0 +1,28 @@
+$age = 18
+
+show "=== Equality ==="
+check $age == 18 {
+    show "Age is 18"
+}
+
+show "=== Greater Than ==="
+check $age > 16 {
+    show "Age is greater than 16"
+}
+
+show "=== Less Than ==="
+check $age < 21 {
+    show "Age is less than 21"
+}
+
+show "=== Otherwise ==="
+check $age == 20 {
+    show "Age is 20"
+} otherwise {
+    show "Age is not 20"
+}
+
+show "=== Logical Operators ==="
+check $age >= 18 and $age <= 21 {
+    show "Age is within the range"
+}

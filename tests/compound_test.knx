@@ -1,0 +1,13 @@
+$score = 10
+
+$score += 5
+show $score
+
+$score -= 3
+show $score
+
+$score *= 2
+show $score
+
+$score /= 4
+show $score

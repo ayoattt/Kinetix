@@ -1,0 +1,5 @@
+func greet($name) {
+    show "Hello, {name}!"
+}
+
+greet()

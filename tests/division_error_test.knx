@@ -1,0 +1,6 @@
+func calculate() {
+    $result = 10 / 0
+    give $result
+}
+
+show calculate()

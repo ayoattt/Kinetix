@@ -1,0 +1,15 @@
+$numbers = (1, 2, 3)
+
+func announce($number) {
+    show "Number: {number}"
+}
+
+for $number in $numbers {
+    announce($number)
+
+    check $number > 1 {
+        show "This number is greater than 1!"
+    } otherwise {
+        show "This is the first number."
+    }
+}

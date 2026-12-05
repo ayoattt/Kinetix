@@ -1,0 +1,4 @@
+load "file"
+
+file.write("safety_test.txt", "Original content")
+file.write("safety_test.txt", "New content")

@@ -1,0 +1,2 @@
+[console_scripts]
+kinetix = kinetix.__main__:main

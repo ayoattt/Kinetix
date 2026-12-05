@@ -1,0 +1,30 @@
+load "math"
+load "random"
+
+func calculate_score($points, $multiplier) {
+    give $points * $multiplier
+}
+
+$games = ("Minecraft", "Terraria", "Geometry Dash")
+$player = "Alex"
+$score = calculate_score(100, 2)
+$bonus = random.integer(1, 10)
+
+show "=== Kinetix Combined Test ==="
+show "Player: {player}"
+
+for $game in $games {
+    show "Game: {game}"
+}
+
+check $score >= 200 {
+    show "Score requirement passed!"
+} otherwise {
+    show "Score requirement failed."
+}
+
+show "Final score:"
+show $score + $bonus
+
+show "Square root of score:"
+show math.sqrt($score)

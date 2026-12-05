@@ -1,0 +1,18 @@
+show "=== Repeat Loop ==="
+repeat 3 {
+    show "Hello!"
+}
+
+show "=== While Loop ==="
+$count = 1
+while $count <= 3 {
+    show $count
+    $count++
+}
+
+show "=== For Loop ==="
+$games = ("Minecraft", "Geometry Dash", "Terraria")
+
+for $game in $games {
+    show $game
+}

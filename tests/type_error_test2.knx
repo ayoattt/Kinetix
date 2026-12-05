@@ -1,0 +1,6 @@
+$age = 18
+$name = "Kinetix"
+
+$result = $age - $name
+
+show $result

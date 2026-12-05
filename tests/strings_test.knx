@@ -1,0 +1,22 @@
+show "=== Basic Strings ==="
+$name = "Kinetix"
+$message = "Hello!"
+show $name
+show $message
+
+show "=== String Concatenation ==="
+$first = "Hello"
+$second = "World"
+show $first + " " + $second
+
+show "=== String Interpolation ==="
+$language = "Kinetix"
+show "Welcome to {language}!"
+
+show "=== String Methods ==="
+$text = "Hello World"
+show $text.uppercase()
+show $text.lowercase()
+show $text.replace("World", "Kinetix")
+show $text.contains("Hello")
+show $text.length

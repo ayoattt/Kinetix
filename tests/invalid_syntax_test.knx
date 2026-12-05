@@ -1,0 +1,4 @@
+show "=== Syntax Error Test ==="
+
+check true {
+    show "This block is missing its closing brace."

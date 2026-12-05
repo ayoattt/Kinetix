@@ -1,0 +1,6 @@
+
+func calculate() {
+    show $missing
+}
+
+calculate()

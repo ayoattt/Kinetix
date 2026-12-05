@@ -1,0 +1,14 @@
+$score = 10
+
+$score++
+show $score
+
+$score--
+show $score
+
+$score++
+$score++
+show $score
+
+$score--
+show $score

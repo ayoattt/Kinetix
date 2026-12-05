@@ -1,0 +1,11 @@
+load "file"
+
+show "=== File Writing ==="
+file.write("kinetix_test.txt", "Hello from Kinetix!")
+
+show "=== File Reading ==="
+$content = file.read("kinetix_test.txt")
+show $content
+
+show "=== File Exists ==="
+show file.exists("kinetix_test.txt")

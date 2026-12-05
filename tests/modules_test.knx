@@ -1,0 +1,14 @@
+show "=== Math Module ==="
+load "math"
+show math.sqrt(25)
+show math.floor(4.8)
+show math.ceil(4.2)
+
+show "=== Random Module ==="
+load "random"
+$number = random.randint(1, 10)
+show $number
+
+show "=== Time Module ==="
+load "time"
+show time.now()

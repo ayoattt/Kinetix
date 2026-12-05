@@ -1,0 +1,3 @@
+$age: integer = 25
+$age = 30
+show $age

@@ -1,0 +1,3 @@
+$games = ("Minecraft", "Terraria")
+
+show $games.get(10)

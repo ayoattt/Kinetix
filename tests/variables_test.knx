@@ -1,0 +1,35 @@
+$name = "Kinetix"
+$age = 1
+$price = 9.99
+$active = true
+$empty = null
+
+show "=== Automatic Types ==="
+show $name
+show $age
+show $price
+show $active
+show $empty
+
+show "=== Reassignment ==="
+$age = 2
+$name = "Kinetix Language"
+show $age
+show $name
+
+show "=== Explicit Types ==="
+$level: integer = 10
+$version: decimal = 0.1
+$title: string = "Kinetix"
+$enabled: boolean = true
+
+show $level
+show $version
+show $title
+show $enabled
+
+show "=== Typed Reassignment ==="
+$level = 20
+$title = "Kinetix 0.1.0"
+show $level
+show $title

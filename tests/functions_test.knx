@@ -1,0 +1,25 @@
+func greet() {
+    show "Hello from Kinetix!"
+}
+
+func add($a, $b) {
+    give $a + $b
+}
+
+func multiply($a, $b) {
+    give $a * $b
+}
+
+show "=== Basic Function ==="
+greet()
+
+show "=== Addition ==="
+$result = add(10, 5)
+show $result
+
+show "=== Multiplication ==="
+$product = multiply(6, 7)
+show $product
+
+show "=== Nested Function Calls ==="
+show add(multiply(2, 3), 4)
