@@ -1,0 +1,40 @@
+{
+  "name": "kinetix-language",
+  "displayName": "Kinetix Language",
+  "description": "Official language support for the Kinetix programming language.",
+  "version": "1.0.0",
+  "publisher": "ayoattt",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "icon": "icons/kinetix.png",
+  "contributes": {
+    "languages": [
+      {
+        "id": "kinetix",
+        "aliases": [
+          "Kinetix",
+          "kinetix"
+        ],
+        "extensions": [
+          ".knx"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/kinetix.png",
+          "dark": "./icons/kinetix.png"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "kinetix",
+        "scopeName": "source.knx",
+        "path": "./syntaxes/kinetix.tmLanguage.json"
+      }
+    ]
+  }
+}
